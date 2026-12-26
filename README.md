@@ -6,12 +6,14 @@ Bu depoda yalnız kurulum ve güncelleme dosyaları bulunur. Kaynak kod burada d
 
 ## Durum
 
-İlk sürüm henüz yayınlanmadı. Yayınlandığında [Releases](https://github.com/OmniSimulation/omni-releases/releases) sayfasında olacak.
+Deneme sürümü. Gerçek platformda henüz denenmedi, yalnız sanal platformla denendi.
+
+Sürümler [Releases](https://github.com/OmniSimulation/omni-releases/releases) sayfasındadır.
 
 ## Kurulum
 
 1. Releases sayfasından en yeni sürümün `OmniApp-win-Setup.exe` dosyasını indir.
-2. Dosyayı çalıştır. Yönetici izni gerekmez.
+2. Dosyayı çalıştır. Yönetici izni gerekmez. Program imzasız olduğu için Windows uyarı gösterebilir.
 3. Omni açılınca ekrandaki ilk kurulum adımlarını izle.
 
 Kurmadan kullanmak için `OmniApp-win-Portable.zip` dosyasını indir ve bir klasöre çıkar.
