@@ -10,7 +10,7 @@ Omni moves a four-legged motion platform together with the game.
 
 ## Status
 
-Early version. Tested only with a virtual platform, not yet on the real one. The app is in Turkish for now.
+Early version. Tested only with a virtual platform, not yet on the real one.
 
 ## Install
 
